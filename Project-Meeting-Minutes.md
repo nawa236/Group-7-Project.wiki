@@ -1,4 +1,26 @@
-# 2/1/15
+# 2/18/19
+
+## Meeting Minutes
+### The team held a second meeting in class for 1 hour.
+* Team decided based on time constraints that initial project was unrealistic
+* Team decided to create a suite of existing casino type games
+* Team decided to program using python and will meet this week to start coding
+
+### Attributions
+* All team members equally contributed to ideas
+* Tarter created meeting minutes page and organized wiki
+* Patel created Groupme to help communicate between project partners
+* Wade started creating UML diagram to organize program
+* Dishman helped discuss ideas on how to lay out program
+
+### Direction
+* Group will meet again on 2/19 to begin coding
+* Team will set time to meet weekly
+* Team will ensure necessary requirements are completed for 1st iteration
+
+
+
+# 2/1/19
 
 ## Meeting Minutes
 ### The team held an initial meeting in class for 1 hour.
