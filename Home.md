@@ -1,3 +1,3 @@
 Welcome to the Group-7-Project wiki!
 
-The sidebar has links to Project Meeting minutes as well as other information.
+The sidebar has links to Project Meeting Minutes as well as other important information ->
