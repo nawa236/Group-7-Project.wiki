@@ -1,12 +1,3 @@
-REPLACE "<text>" WITH YOUR ANSWERS AND ADD TEXT FOR "...".
-
-Chosen scenario: <Scenario Number>. <Scenario Name>
-
-User Stories and Prioritization
-(Your stories should be sorted by their priority.
-For example, all priority 1 stories need to be ranked top.
-The order does not matter within the same priority.)
-===============================
 1: 
 Title: Game menu
 Priority: 1
