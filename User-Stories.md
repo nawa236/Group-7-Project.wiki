@@ -80,13 +80,13 @@ Hours per Week: 23
 * Iteration 1:
 
 ** Week 1:
-Game menu
+Game menu,
 Create cards
 ...
 Settings
 
 ** Week 2:
-Spades
+Spades,
 Roulette
 ...
 Create dice
@@ -94,13 +94,13 @@ Create dice
 * Iteration 2:
 
 ** Week 3:
-Game Display
+Game Display,
 Settings
 ...
 Poker
 
 ** Week 4:
-Black-Jack
+Black-Jack,
 Statistics
 ...
 Chuck-a-luck
@@ -114,12 +114,16 @@ Breaking the Most Complex User Story into at Least 3 Tasks
 ==========================================================
 
 Game Menu (1)
+
 Task A: Choose game GUI task
 Create a guy to allow the user to choose the game that the player(s) chooses to play
+
 Task B: Record game choice
 Record the choice that the user wants
+
 Task C: Enter the specific game menu
 Enter the specific game menu that the user chose where game specific choices are made
+
 Task D: Enter the game
 Go into the game the user chose to allow them to start playing
 
