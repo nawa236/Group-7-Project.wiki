@@ -1,3 +1,27 @@
+# 3/3/19
+
+## Meeting Minutes
+### The team held a fourth meeting
+* Each team member will be picking a game to implement text-based
+* After games work text based will move forward with GUI
+
+### Attributions
+* Tarter working on spades game, took minutes
+* Patel working on Poker
+* Wade working on Blackjack
+* Dishman working on Roulette
+
+### Direction
+* Group will reconvene after spring break
+* Everyone will be working on their code this week
+
+
+
+# 2/25/19
+
+## Meeting Minutes
+### The team held a meeting, decided everyone was busy this week, looking to make contributions to project next week.
+
 # 2/18/19
 
 ## Meeting Minutes
@@ -18,6 +42,13 @@
 * Team will set time to meet weekly
 * Team will ensure necessary requirements are completed for 1st iteration
 
+### Artifacts 
+*Project Proposal
+*README.md	Added code for card deck
+*Spades.py	Text based spades,	10 days ago
+*cardDeck.py	Text based spades,	10 days ago
+*logo32x32.png	working main menu	10 days ago
+*menu.py	working main menu
 
 
 # 2/1/19
