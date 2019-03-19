@@ -70,6 +70,18 @@ Priority: 5
 Units (Story Points): 4
 Have stats on the user during game session of multiple games such as wins, moves, losses, and time.
 
+13:
+Title: Testing
+Priority: 2
+Units (Story Points): 5
+Have Pytest for each individual game along with a collective test of the overall project
+
+14:
+Title: Jenkins
+Priority: 2
+Units (Story Points): 3
+Have Jenkins integrated with our GitHub and our overall project. Have Jenkins run the correct version of python.
+
 
 Iterations
 ==========
@@ -88,25 +100,34 @@ Settings
 ** Week 2:
 Spades,
 Roulette
+Poker
+Black Jack
 ...
 Create dice
 
 * Iteration 2:
 
 ** Week 3:
-Game Display,
-Settings
+Spades
+Roulette
 ...
-Poker
+
 
 ** Week 4:
-Black-Jack,
-Statistics
+Jenkins,
+Pytest
 ...
-Chuck-a-luck
+
 
 ...
-* Iteration N (if needed):
+* Iteration 3:
+** Week 5:
+Poker
+Black Jack
+
+** Week 6:
+Games integration
+Overall Testing
 ...
 
 
