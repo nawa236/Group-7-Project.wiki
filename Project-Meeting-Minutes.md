@@ -1,3 +1,32 @@
+# 3/19/19
+
+## Meeting Minutes
+### The team held a meeting.
+* Team decided how to implement jenkins with project
+* Team implemented a pyunit test for spades.py
+* Team reviewed user stories
+
+### Attributions
+* Most team members equally contributed to ideas
+* Patel created meeting minutes page and organized wiki. Helped implement Jenkins and testing for project
+* Tarter implemented first pytest for spades
+* Wade helped implement Jenkins and testing for project
+* Dishman was not in attendance. Added code for roulette 
+
+### Direction
+* Team will use layout from pyunit test to implement with jenkins for the rest of the project
+* Team will implement more games based on revision of user stories
+* Team will implement more test
+
+### Artifacts 
+*Project Proposal
+*README.md	Added code for card deck
+*Spades.py	Text based spades,	2/8/19
+*cardDeck.py	Text based spades,	2/8/19
+*logo32x32.png	working main menu	2/8/19
+*menu.py	working main menu       2/5/19
+*roulette.py    Game for project        3/19/19
+
 # 3/3/19
 
 ## Meeting Minutes
