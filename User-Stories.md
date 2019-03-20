@@ -82,6 +82,12 @@ Priority: 2
 Units (Story Points): 3
 Have Jenkins integrated with our GitHub and our overall project. Have Jenkins run the correct version of python.
 
+15:
+Title: Freecell
+Priority: 3
+Units (Story Points): 3
+Create the deck. Create the cards. Distribute the cards similar to solitaire to the table. Allow 8 different free spots for the two different open sections
+
 
 Iterations
 ==========
@@ -100,7 +106,7 @@ Settings
 ** Week 2:
 Spades,
 Roulette
-Poker
+Freecell
 Black Jack
 ...
 Create dice
@@ -122,7 +128,7 @@ Pytest
 ...
 * Iteration 3:
 ** Week 5:
-Poker
+Freecell
 Black Jack
 
 ** Week 6:
