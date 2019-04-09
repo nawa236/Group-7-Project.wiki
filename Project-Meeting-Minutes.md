@@ -1,3 +1,28 @@
+# 3/5/19
+
+## Meeting Minutes
+### The team held an initial meeting in class for 1 hour.
+* Team discussed ideas for the project
+* Team discussed what was needed to be done by iteration 3
+
+### Attributions
+* Samir updated wiki meeting minutes
+* Team members equally contributed to ideas and direction of the project
+
+### Artifacts
+*Project Proposal
+*README.md	Added code for card deck
+*Spades.py	Text based spades,	2/8/19
+*cardDeck.py	Text based spades,	2/8/19
+*logo32x32.png	working main menu	2/8/19
+*menu.py	working main menu       2/5/19
+*roulette.py    Game for project        3/19/19
+ 
+
+### Direction
+* The games need a GUI added to them
+* Integration testing needs to be done
+
 # 3/19/19
 
 ## Meeting Minutes
@@ -100,4 +125,6 @@
 * The project proposal must first be approved by the instructor
 * Once approved, the project proposal will be returned and 1st iteration will begin due 2/22/2019
 * Team will meet in class again before 1st iteration
+
+
  
